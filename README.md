@@ -39,7 +39,7 @@ Or do it yourself:
 npx skills add Axeeh/hill-climb -g
 ```
 
-You also need Python 3.9+.
+You also need Python 3.13+.
 
 ## Use it
 

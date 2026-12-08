@@ -17,7 +17,7 @@ This repo publishes three [Agent Skills](https://agentskills.io/specification):
    - Copy by hand: clone the repo and copy the folders under `skills/` into the folder you load skills from. If you don't have your own, use the shared one: `~/.agents/skills/` (user level) or `.agents/skills/` (project level).
    - If you run inside a host that drives agents from several providers (T3 Code, for example), install the skills where each of those agents can find them, so the jury works whichever agent the user picks.
 4. **Don't overwrite a different `council`.** If one already exists and is byte-identical to `skills/council/SKILL.md`, skip it. If it differs, the user has customised it: ask before replacing it.
-5. **Check prerequisites and report what's missing:** Python 3.9+ (`python --version`), and whether the agent can start subagents on models from three providers (in T3 Code, `orchestrator_capabilities`). Missing providers don't block the install, but runs will be marked as degraded.
+5. **Check prerequisites and report what's missing:** Python 3.13+ (`python --version`), and whether the agent can start subagents on models from three providers (in T3 Code, `orchestrator_capabilities`). Missing providers don't block the install, but runs will be marked as degraded.
 6. **Offer to record their settings** in their own agent instructions file (`AGENTS.md` or its equivalent), never in the skill files: council members, default target, where run logs go.
 7. Confirm by listing the installed folders. Run `python <skills-dir>/hill-climb/scripts/aggregate.py <repo>/examples/landing-page` if the repo is still cloned: it must print `RESULT: PASS`.
 
@@ -51,7 +51,7 @@ CONTRIBUTING.md                       contribution rules and PR checks
 - **Credit Theo.** Keep the video link and the tstack credit in `SKILL.md` and `README.md`. A new idea from Theo gets credited the same way.
 - **Keep the README short.** It is for people deciding whether to install: what it does, a simple diagram, install, a few examples, contributing, credits. Details go in `SKILL.md`, `references/` or this file.
 - **Quote exactly.** Numbers and quotes attributed to the video must match what is said in it. If you can't verify one, remove it.
-- **The scripts use only the standard library** and support Python 3.9+. Their exit codes stay stable (the tables are in each skill's `references/run-format.md`). Any change to an output format must also update the tests and `references/run-format.md` (and, for `aggregate.py`, `references/scorecard-template.md`).
+- **The scripts use only the standard library** and support Python 3.13+. Their exit codes stay stable (the tables are in each skill's `references/run-format.md`). Any change to an output format must also update the tests and `references/run-format.md` (and, for `aggregate.py`, `references/scorecard-template.md`).
 - **No scores in `blind-climb`.** Its brief, its script and its PR table never ask for or show a number; that is the point of the skill.
 - **One copyright line per license.** `hill-climb` and `blind-climb` are MIT under the single notice in [LICENSE](LICENSE) ("Copyright (c) 2026 Axeeh"); don't add personal copyright lines to files. Theo's copyright line in `skills/council/LICENSE` stays, because his MIT license requires it.
 - **English everywhere** in this repo.
