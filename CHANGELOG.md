@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-08
+
+### Changed
+
+- The scripts now require Python 3.13 or newer instead of 3.9. Python 3.9 and 3.10 no longer get security fixes, and GitHub's current Ubuntu runners no longer provide 3.9.
+- CI tests Python 3.13 and 3.14, and a failure on one version no longer cancels the other.
+
 ## [2.0.1] - 2026-11-07
 
 ### Changed
